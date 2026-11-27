@@ -1,19 +1,48 @@
-# VaultFold
+<div align="center">
 
-**Offline-first, local-only cryptocurrency portfolio tracker and market explorer built with Expo SDK 58 (React Native 0.88, New Architecture), strict TypeScript 6, Clean Architecture, MMKV AES-256 storage, and arbitrary-precision decimal arithmetic.**
-
-[![CI](https://github.com/muhammedelnady/VaultFold/actions/workflows/ci.yml/badge.svg)](https://github.com/muhammedelnady/VaultFold/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img width="100%" src="./assets/banner-dark.svg" alt="VaultFold — Offline-First Encrypted Crypto Portfolio &amp; Foldable Market Explorer" />
+</picture>
 
 <p align="center">
-  <img src="assets/screenshots/demo.gif" alt="VaultFold Interactive Demo" width="24%" />
-  &nbsp;
-  <img src="assets/screenshots/mobile-portrait.png" alt="Mobile Portrait Layout" width="24%" />
-  &nbsp;
-  <img src="assets/screenshots/foldable-flat.png" alt="Foldable Flat Expanded Layout" width="24%" />
-  &nbsp;
-  <img src="assets/screenshots/foldable-book.png" alt="Foldable Book / Hinge Posture" width="24%" />
+  <b>Offline-first, privacy-preserving cryptocurrency portfolio ledger and market explorer built with Expo SDK 58 (React Native 0.88, New Architecture), strict TypeScript 6, Clean Architecture, MMKV AES-256 storage, Skia 120Hz charts, and adaptive foldable postures.</b>
 </p>
+
+<p align="center">
+  <a href="https://github.com/muhammedelnady/VaultFold/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/muhammedelnady/VaultFold/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20GATE&labelColor=0D1117" alt="CI Status" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/EXPO_SDK-58-10B981?style=for-the-badge&logo=expo&logoColor=white&labelColor=0D1117" alt="Expo SDK 58" />&nbsp;
+  <img src="https://img.shields.io/badge/TYPESCRIPT-6.0_STRICT-38BDF8?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117" alt="TypeScript 6 Strict" />&nbsp;
+  <img src="https://img.shields.io/badge/VAULT-MMKV_AES--256-6366F1?style=for-the-badge&labelColor=0D1117" alt="MMKV AES-256" />&nbsp;
+  <img src="https://img.shields.io/badge/TESTS-505_PASSING-10B981?style=for-the-badge&logo=jest&logoColor=white&labelColor=0D1117" alt="505 Passing Tests" />&nbsp;
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-F59E0B?style=for-the-badge&labelColor=0D1117" alt="MIT License" /></a>
+</p>
+
+</div>
+
+---
+
+## Visual Showcase — Mobile & Adaptive Foldable Postures
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="25%" align="center">Interactive Live Demo</th>
+      <th width="25%" align="center">Compact Portrait</th>
+      <th width="25%" align="center">Foldable Flat Dual-Pane</th>
+      <th width="25%" align="center">Foldable Book / Hinge</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="assets/screenshots/demo.gif" alt="VaultFold Interactive Demo" width="100%" /></td>
+      <td align="center"><img src="assets/screenshots/mobile-portrait.png" alt="Mobile Portrait Layout" width="100%" /></td>
+      <td align="center"><img src="assets/screenshots/foldable-flat.png" alt="Foldable Flat Expanded Layout" width="100%" /></td>
+      <td align="center"><img src="assets/screenshots/foldable-book.png" alt="Foldable Book / Hinge Posture" width="100%" /></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
